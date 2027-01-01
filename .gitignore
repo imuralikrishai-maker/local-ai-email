@@ -1,0 +1,15 @@
+node_modules/
+.next/
+.local/
+.env*
+*.log
+*.tsbuildinfo
+.venv/
+__pycache__/
+credentials*.json
+token*.json
+*.sqlite*
+*.db
+.DS_Store
+private*
+photos/
